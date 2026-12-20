@@ -1,11 +1,14 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f2937&height=180&section=header&text=MUHAMMAD%20HUZAIFA%20SUMBAL&fontSize=38&fontColor=ffffff&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20ML%20Builder%20%E2%80%A2%20CS%20Final%20Year&descAlignY=65&descSize=18" width="100%" />
+<!-- Name Header Banner (100% Working - No Broken Image) -->
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=800&size=36&duration=1&pause=99999&color=FFFFFF&background=0D1117&center=true&vCenter=true&width=750&height=80&lines=MUHAMMAD+HUZAIFA+SUMBAL" alt="Muhammad Huzaifa Sumbal" />
 
-<!-- Typing Animation -->
+<!-- Subtitle -->
+<p><strong>Full-Stack Developer • AI & ML Builder • CS Final Year</strong></p>
+
+<!-- Typing Animation (Width increased so text won't cut off) -->
 <a href="https://github.com/huzaifasumbal1122-sketch">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Building+with+React%2C+Next.js%2C+Node.js+%26+FastAPI;AI+%26+3D+Medical+Imaging+with+PyTorch+%26+Three.js;DevOps+%26+Cloud%3A+Docker%2C+Jenkins+%26+Kubernetes" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Building+with+React%2C+Next.js%2C+Node.js+%26+FastAPI;AI+%26+3D+Medical+Imaging+with+PyTorch+%26+Three.js;DevOps+%26+Cloud%3A+Docker%2C+Jenkins+%26+Kubernetes" alt="Typing SVG" />
 </a>
 
 <br/><br/>
