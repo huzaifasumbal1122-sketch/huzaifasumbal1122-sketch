@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f2937&height=180&section=header&text=MUHAMMAD%20HUZAIFA%20SUMBAL&fontSize=40&fontColor=ffffff&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20ML%20Builder&descAlignY=65&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f2937&height=180&section=header&text=MUHAMMAD%20HUZAIFA%20SUMBAL&fontSize=38&fontColor=ffffff&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20ML%20Builder&descAlignY=65&descSize=18" width="100%" />
 
 <!-- Typing Animation -->
 <a href="https://github.com/huzaifasumbal1122-sketch">
