@@ -17,10 +17,10 @@
 <a href="https://github.com/huzaifasumbal1122-sketch">
   <img src="https://img.shields.io/badge/GITHUB-FOLLOW-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="mailto:huzaifasumbal1122@gmail.com">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=huzaifasumbal1122@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/EMAIL-DROP_A_LINE-111827?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-<a href="https://www.linkedin.com/in/huzaifa-sumbal-5a9720259">
+<a href="https://www.linkedin.com/in/huzaifa-sumbal-5a9720259" target="_blank">
   <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-111827?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
