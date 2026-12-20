@@ -1,16 +1,68 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**huzaifasumbal1122-sketch/huzaifasumbal1122-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f2937&height=180&section=header&text=MUHAMMAD%20HUZAIFA%20SUMBAL&fontSize=38&fontColor=ffffff&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20ML%20Builder%20%E2%80%A2%20CS%20Final%20Year&descAlignY=65&descSize=18" width="100%" />
 
-Here are some ideas to get you started:
+<!-- Typing Animation -->
+<a href="https://github.com/huzaifasumbal1122-sketch">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Building+with+React%2C+Next.js%2C+Node.js+%26+FastAPI;AI+%26+3D+Medical+Imaging+with+PyTorch+%26+Three.js;DevOps+%26+Cloud%3A+Docker%2C+Jenkins+%26+Kubernetes" alt="Typing SVG" />
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/><br/>
+
+<!-- Social Badges (Apne real links replace kar lein) -->
+<a href="https://your-portfolio-link.com">
+  <img src="https://img.shields.io/badge/PORTFOLIO-VISIT_SITE-111827?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="mailto:your-email@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-DROP_A_LINE-111827?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/your-username">
+  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-111827?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+### ⚡ Featured Engineering
+
+<table>
+  <tr>
+    <td width="50%">
+      <h4>🧠 <a href="https://github.com/huzaifasumbal1122-sketch">Mind Modeler 3D</a></h4>
+      <p>AI-based 3D brain tumor segmentation & interactive visualization platform using PyTorch (3D U-Net/V-Net), FastAPI, Three.js, and VTK.js.</p>
+    </td>
+    <td width="50%">
+      <h4>🌿 <a href="https://github.com/huzaifasumbal1122-sketch/plant-disease-detector-tests">Plant Disease Detector Tests</a></h4>
+      <p>Automated testing suite with 15 headless Selenium test cases in JavaScript for a plant disease detector web application.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h4>🏦 <a href="https://github.com/huzaifasumbal1122-sketch">Smart Bank Management System</a></h4>
+      <p>Low-level banking system built in MIPS assembly (MARS) with PIN auth, fund transfers, transaction history ring buffer, and admin panel.</p>
+    </td>
+    <td width="50%">
+      <h4>📊 <a href="https://github.com/huzaifasumbal1122-sketch">Custom Trading Dashboard</a></h4>
+      <p>Dark-themed web dashboard calculating weighted-average entry prices and Buy/Sell P&L for retail trading analysis.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
+</div>
