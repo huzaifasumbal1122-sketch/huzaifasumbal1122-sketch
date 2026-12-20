@@ -13,14 +13,14 @@
 
 <br/><br/>
 
-<!-- Social Badges (Apne real links replace kar lein) -->
-<a href="https://your-portfolio-link.com">
-  <img src="https://img.shields.io/badge/PORTFOLIO-VISIT_SITE-111827?style=for-the-badge&logo=vercel&logoColor=white" />
+<!-- Social Badges -->
+<a href="https://github.com/huzaifasumbal1122-sketch">
+  <img src="https://img.shields.io/badge/GITHUB-FOLLOW-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="mailto:your-email@gmail.com">
+<a href="mailto:huzaifasumbal1122@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-DROP_A_LINE-111827?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-<a href="https://linkedin.com/in/your-username">
+<a href="https://www.linkedin.com/in/huzaifa-sumbal-5a9720259">
   <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-111827?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
@@ -37,18 +37,18 @@
       <p>AI-based 3D brain tumor segmentation & interactive visualization platform using PyTorch (3D U-Net/V-Net), FastAPI, Three.js, and VTK.js.</p>
     </td>
     <td width="50%">
-      <h4>🌿 <a href="https://github.com/huzaifasumbal1122-sketch/plant-disease-detector-tests">Plant Disease Detector Tests</a></h4>
-      <p>Automated testing suite with 15 headless Selenium test cases in JavaScript for a plant disease detector web application.</p>
+      <h4>📈 <a href="https://github.com/huzaifasumbal1122-sketch">PivotPulse</a></h4>
+      <p>Real-time multi-timeframe market monitoring & alerting platform for MEXC Perpetual Futures built with FastAPI, WebSockets, SQLite, Kotlin & Jetpack Compose.</p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h4>🏦 <a href="https://github.com/huzaifasumbal1122-sketch">Smart Bank Management System</a></h4>
-      <p>Low-level banking system built in MIPS assembly (MARS) with PIN auth, fund transfers, transaction history ring buffer, and admin panel.</p>
+      <h4>🌿 <a href="https://github.com/huzaifasumbal1122-sketch/plant-disease-detector-tests">Plant Disease Detector Tests</a></h4>
+      <p>Automated testing suite with 15 headless Selenium test cases in JavaScript for a plant disease detector web application.</p>
     </td>
     <td width="50%">
-      <h4>📊 <a href="https://github.com/huzaifasumbal1122-sketch">Custom Trading Dashboard</a></h4>
-      <p>Dark-themed web dashboard calculating weighted-average entry prices and Buy/Sell P&L for retail trading analysis.</p>
+      <h4>🏦 <a href="https://github.com/huzaifasumbal1122-sketch">Smart Bank Management System</a></h4>
+      <p>Low-level banking system built in MIPS assembly (MARS) with PIN auth, fund transfers, transaction history ring buffer, and admin panel.</p>
     </td>
   </tr>
 </table>
